@@ -1,0 +1,131 @@
+/* Phone-only corrections. Desktop and tablet retain the source styles. */
+@media (max-width: 767px) {
+  /* The original mobile artwork is 1080 × 1350. Keep all of it visible,
+     including when the background-slideshow script has not initialized. */
+  .elementor-3965 .elementor-element.elementor-element-f59f603 {
+    display: flex !important;
+    width: 100%;
+    max-width: 100%;
+    min-height: 0 !important;
+    height: auto !important;
+    aspect-ratio: 4 / 5;
+    --min-height: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    background-image: url('/palladiumjanseva/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-14-at-4.51.25-PM-1.jpeg');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  .elementor-3965 .elementor-element-f59f603 .elementor-background-slideshow__slide__image {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+  /* A single logo/menu row replaces the source's fixed mobile offsets. */
+  .elementor-312 .elementor-element.elementor-element-4417d17 {
+    position: relative;
+    margin: 0 !important;
+    padding: 10px 16px !important;
+    background: #fff;
+  }
+  .elementor-312 .elementor-element-4417d17 > .elementor-container {
+    display: flex;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 56px;
+  }
+  .elementor-312 .elementor-element.elementor-element-1720bec {
+    order: 0;
+    flex: 1 1 auto;
+    width: auto !important;
+    min-width: 0;
+  }
+  .elementor-312 .elementor-element.elementor-element-6a87a35 {
+    order: 1;
+    flex: 0 0 44px;
+    width: 44px !important;
+    position: static;
+  }
+  .elementor-312 .elementor-element-4417d17 > .elementor-container > .elementor-column > .elementor-widget-wrap {
+    margin: 0 !important;
+    padding: 0 !important;
+    --e-column-margin-left: 0px;
+    --e-column-margin-right: 0px;
+    align-items: center !important;
+    align-content: center !important;
+  }
+  .elementor-312 .elementor-element.elementor-element-325466b {
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: left;
+  }
+  .elementor-312 .elementor-element-325466b img {
+    display: block;
+    width: 250px;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 64px;
+    object-fit: contain;
+    object-position: left center;
+  }
+  .elementor-312 .elementor-element.elementor-element-66a5c7d {
+    position: static;
+    width: 44px !important;
+    max-width: 44px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    --container-widget-width: 44px;
+  }
+  .elementor-312 .elementor-element-6a87a35 > .elementor-widget-wrap,
+  .elementor-312 .elementor-element-66a5c7d .wpr-mobile-nav-menu-container,
+  .elementor-312 .elementor-element-66a5c7d .elementor-widget-container {
+    position: static;
+  }
+  .elementor-312 .elementor-element-66a5c7d .wpr-mobile-toggle-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 44px;
+    text-align: right;
+  }
+  .elementor-312 .elementor-element-66a5c7d .wpr-mobile-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 9px;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  .elementor-312 .elementor-element-66a5c7d .wpr-mobile-toggle-line {
+    width: 26px;
+    height: 2px;
+    flex-shrink: 0;
+  }
+  .elementor-312 .elementor-element-66a5c7d.wpr-mobile-menu-custom-width .wpr-mobile-nav-menu {
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    left: auto !important;
+    width: min(360px, calc(100vw - 32px)) !important;
+    max-width: calc(100vw - 32px);
+    margin: 0 !important;
+    max-height: calc(100dvh - 150px);
+    overflow-y: auto;
+    background: #fff;
+    box-shadow: 0 10px 24px rgb(6 40 59 / 14%);
+    z-index: 50;
+  }
+}

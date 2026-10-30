@@ -1,0 +1,21 @@
+{
+  "pages": 99,
+  "verified_http_paths": 1320,
+  "total_http_paths": 1320,
+  "paths_outside_folder": [],
+  "missing_references": [
+    "/palladiumjanseva/wp-comments-post.php",
+    "/palladiumjanseva/wp-content/*",
+    "/palladiumjanseva/wp-content/plugins/*",
+    "/palladiumjanseva/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/img/image-masking/svg-shapes/",
+    "/palladiumjanseva/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/video-play.png",
+    "/palladiumjanseva/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/vimeo-play.png",
+    "/palladiumjanseva/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/youtube-play.png",
+    "/palladiumjanseva/wp-content/themes/royal-elementor-kit/*",
+    "/palladiumjanseva/wp-content/uploads/*",
+    "/palladiumjanseva/wp-json/elementskit/v1/",
+    "/palladiumjanseva/wp-json/metform/v1/forms/views/",
+    "/palladiumjanseva/wp-json/wpraddons/v1"
+  ],
+  "visual_browser_test": "Not available; static references and HTTP responses tested."
+}
