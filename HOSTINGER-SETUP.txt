@@ -1,19 +1,11 @@
-DEPLOY AT https://pixel.cozmoh.com/palladiumjanseva/
+DEPLOY AT https://palladiumjanseva.com/
 
-Upload and extract the palladiumjanseva folder directly inside the document
-root for pixel.cozmoh.com (normally public_html).
+Upload and extract palladiumjanseva-hostinger.zip directly inside your
+Hostinger domain document root (normally public_html).
 
-Correct file location: public_html/palladiumjanseva/index.html
-Keep ALL files and subfolders inside palladiumjanseva, including .htaccess.
-Do not move assets to public_html. There is no outer dist folder.
-If palladiumjanseva already exists, back it up and replace its contents with
-this version. Do not create palladiumjanseva/palladiumjanseva by nesting it.
+Correct file location: public_html/index.html
+Keep ALL files and subfolders inside public_html, including .htaccess and .env.
+Do not nest files inside public_html/palladiumjanseva/.
 
-After replacing the files, hard-refresh the page with Ctrl+F5.
-The fixed path is /palladiumjanseva/; changing the folder name requires
-updating paths again.
-
-99 static pages and local CSS, scripts, images and fonts are included.
-Existing mobile styles are preserved. Contact/appointment forms and blog
-comments are still static: submissions are not sent or stored. Phone and
-WhatsApp links remain available. Third-party embeds require internet access.
+After replacing the files, hard-refresh the page with Ctrl+F5
+(and purge Hostinger LiteSpeed/CDN cache if enabled).

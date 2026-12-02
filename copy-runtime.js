@@ -13,14 +13,10 @@
                 }
             }
         }
-        var path = window.location.pathname;
-        if (path.indexOf('/palladiumjanseva') !== -1) {
-            return '/palladiumjanseva/send_mail.php';
-        }
         try {
-            return new URL('send_mail.php', window.location.href).href;
+            return new URL('/send_mail.php', window.location.href).href;
         } catch(e) {
-            return 'send_mail.php';
+            return '/send_mail.php';
         }
     }
 
